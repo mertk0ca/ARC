@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a70e369d3564c43cb7c5349324d17c5d626f7e7baee9a9613bf9bcefe6312973
-size 372
+fileFormatVersion: 2
+guid: 9bdcb33c2a78d0d49a739f83ed245b35
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Bathroom/TissueHanger01.prefab
+  uploadId: 785398

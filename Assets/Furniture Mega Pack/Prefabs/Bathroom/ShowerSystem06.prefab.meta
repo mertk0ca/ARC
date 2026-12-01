@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:2caacf1372c5ce9e353461210fa7521c0177e4d40924d75e1735ac07930e04ef
-size 372
+fileFormatVersion: 2
+guid: d81ff99cac320aa4c80f7ffe342241a1
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Bathroom/ShowerSystem06.prefab
+  uploadId: 785398

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:50c32a7758d669a459e05ead4b938f8ba4ade1a414932657418b0cb4b3681f50
-size 372
+fileFormatVersion: 2
+guid: 9aefece49c632a84386617e1f6363ba5
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Kitchen/MicrowaveOven07.prefab
+  uploadId: 785398

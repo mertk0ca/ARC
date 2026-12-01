@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b58667ecf659d1110c1c14b65df97c383bbe91a73faca16834ea3eb605a055a2
-size 371
+fileFormatVersion: 2
+guid: d6b3027b10181174285683d901c6869c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Bathroom/TowelHanger07.prefab
+  uploadId: 785398

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:8a87a4cc7d735346090e63de4566f9c6b66fd17d6f1b947d1c0ab12468846d22
-size 373
+fileFormatVersion: 2
+guid: 1e857d2bff9a97a4f95589e83aadfd4a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Kitchen/CabinetCCorner01.prefab
+  uploadId: 785398

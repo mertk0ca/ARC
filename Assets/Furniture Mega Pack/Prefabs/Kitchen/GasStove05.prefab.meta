@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:45807a0e66a603782fe2eeca85a1adcd0a86caec7493d6649fd48b252325d862
-size 367
+fileFormatVersion: 2
+guid: c04a2c3fec6c47444920f7959c2dc1c0
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Kitchen/GasStove05.prefab
+  uploadId: 785398

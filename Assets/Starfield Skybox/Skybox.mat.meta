@@ -1,3 +1,16 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:73228bcd12d6db79cffebad4d8a46276234eae5de90353de8c73d8d769264934
-size 378
+fileFormatVersion: 2
+guid: 81f714daf7144784b8a2f42f1cd30927
+timeCreated: 1497127647
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 92717
+  packageName: Starfield
+  packageVersion: 1.0
+  assetPath: Assets/Starfield Skybox/Skybox.mat
+  uploadId: 184477

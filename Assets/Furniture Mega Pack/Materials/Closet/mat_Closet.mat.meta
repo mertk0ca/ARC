@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:47918a792e40c289ea22eca3169c6d7885d44ffd2704681e90a8a370cabfacdb
-size 399
+fileFormatVersion: 2
+guid: 974f06aa674f000428963c75a2e96603
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Materials/Closet/mat_Closet.mat
+  uploadId: 785398

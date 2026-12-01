@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:183d455db492320f79285e00a9be820b904390c6c202ea09bd010f8f68769c7b
-size 393
+fileFormatVersion: 2
+guid: 595cdeea06e831848902476806feaede
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 148411
+  packageName: Door Free Pack Aferar
+  packageVersion: 1.0
+  assetPath: Assets/01_AssetStore/DoorPackFree/Scenes/WhitePlaster.mat
+  uploadId: 318539

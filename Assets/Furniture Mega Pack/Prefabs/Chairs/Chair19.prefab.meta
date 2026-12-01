@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a16c8b949b97868702fa94f02c4f273af34af8d5283744fb20827493564c2b62
-size 363
+fileFormatVersion: 2
+guid: f6835c54c93c30e4189990ad0c97fe8c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Chairs/Chair19.prefab
+  uploadId: 785398

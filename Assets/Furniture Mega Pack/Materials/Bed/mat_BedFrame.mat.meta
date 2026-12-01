@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:100d548b7ee62cea18e9b37d67b99846c8510c43b24555fd5996f088d9f000e9
-size 398
+fileFormatVersion: 2
+guid: 3dd5ce5af6e1b7741a19623c4bc951f6
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Materials/Bed/mat_BedFrame.mat
+  uploadId: 785398

@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:6c366bb8a8b3245779b6ef6859c13247488c39be9093a66acc07980b60412513
-size 386
+fileFormatVersion: 2
+guid: bca819c7880d78245b09885ed9230437
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 148411
+  packageName: Door Free Pack Aferar
+  packageVersion: 1.0
+  assetPath: Assets/01_AssetStore/DoorPackFree/Scenes/Floor.mat
+  uploadId: 318539

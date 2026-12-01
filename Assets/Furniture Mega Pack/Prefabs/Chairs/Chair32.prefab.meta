@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:1a9c91e27894d88b13245ab285a1d959699303cd05a92b91bac0b16671ef117c
-size 363
+fileFormatVersion: 2
+guid: 53ce6d770d23d52418c1b24bfd650d3e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Chairs/Chair32.prefab
+  uploadId: 785398

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e6769b53411bc2395f2904185a7a3f4aef7adcdbd6c322a751a2bd5f092b8691
-size 371
+fileFormatVersion: 2
+guid: cc124287877ca7744a52425119fdf061
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Kitchen/Refrigerator04.prefab
+  uploadId: 785398

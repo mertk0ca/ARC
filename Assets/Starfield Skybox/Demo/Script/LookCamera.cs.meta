@@ -1,3 +1,17 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f6b0c325464c223a0102c46636f0b30e691d772821d1bc03bec94f2e1e9de841
-size 405
+fileFormatVersion: 2
+guid: 9a3e5f51e31f79c4fb340e92ffc286e8
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 92717
+  packageName: Starfield
+  packageVersion: 1.0
+  assetPath: Assets/Starfield Skybox/Demo/Script/LookCamera.cs
+  uploadId: 184477

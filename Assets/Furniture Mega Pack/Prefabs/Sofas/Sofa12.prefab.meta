@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:cbe5938c74ee55b70626646f5fbac307faaa53451adf9174dc2a794bc51b0ced
-size 361
+fileFormatVersion: 2
+guid: 03422070596cad442a2f100cbcdcd576
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Sofas/Sofa12.prefab
+  uploadId: 785398

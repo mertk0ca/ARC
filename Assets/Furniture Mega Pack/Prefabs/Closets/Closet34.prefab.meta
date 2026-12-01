@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d503bab20253c2ab2ce6d63c31e6f5a614cc1809adc9bbc8879c348e7c3990d5
-size 365
+fileFormatVersion: 2
+guid: c8d95f0c0a8b2b842825cbe98c223ad1
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Closets/Closet34.prefab
+  uploadId: 785398

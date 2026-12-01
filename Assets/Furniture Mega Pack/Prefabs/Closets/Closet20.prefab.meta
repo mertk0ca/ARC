@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f3bee88fea9d9796a2a8c7c1b6f126720521e25628a96182e086dfdae7ac3c97
-size 365
+fileFormatVersion: 2
+guid: 113d96753ee257745ab38daccd7a35b5
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Closets/Closet20.prefab
+  uploadId: 785398

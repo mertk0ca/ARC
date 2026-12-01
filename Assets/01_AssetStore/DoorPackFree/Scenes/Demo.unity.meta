@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e0353e28dd785e33726f86b688796bc952605f3437bcaa25c9866ba5e6388df4
-size 354
+fileFormatVersion: 2
+guid: d023fa21e226ff04abc05357e167a872
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 148411
+  packageName: Door Free Pack Aferar
+  packageVersion: 1.0
+  assetPath: Assets/01_AssetStore/DoorPackFree/Scenes/Demo.unity
+  uploadId: 318539

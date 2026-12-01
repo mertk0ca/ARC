@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:2ae9100f9b72b9ca8bff02e000a4b04d0ee6150829c41eb2c35c07bc6883d08f
-size 365
+fileFormatVersion: 2
+guid: e85300fd662ca5d469aa2b7b9fb5ff08
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Drawers/Drawer14.prefab
+  uploadId: 785398

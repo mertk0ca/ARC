@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:c15ee1f23e0478d9f9e635c161def9d933676345a70b739f3e25dffb59c26053
-size 356
+fileFormatVersion: 2
+guid: cb60040219dadd549961b794ea48a5a6
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 148411
+  packageName: Door Free Pack Aferar
+  packageVersion: 1.0
+  assetPath: Assets/01_AssetStore/DoorPackFree/Prefab/DoorV4.prefab
+  uploadId: 318539

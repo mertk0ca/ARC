@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:2e57b95afb96aeeda04d0448625a9182fedaa20164db440f0b4c1990f7901b05
-size 363
+fileFormatVersion: 2
+guid: 509388e3ca0f2504a9bd2bb4420b505b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Chairs/Chair10.prefab
+  uploadId: 785398

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d722b74d1eab422ecac69941f53d570c373c9b6da800263d20f4ce4fba18ede4
-size 366
+fileFormatVersion: 2
+guid: 1d390164e4255da4fa728389b4f1f14e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Bathroom/Toilet01.prefab
+  uploadId: 785398

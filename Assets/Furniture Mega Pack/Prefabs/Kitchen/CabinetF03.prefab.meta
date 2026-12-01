@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:92e280ef000a5c337907b627c73bb62411698e1163ab70b6f1d42eb3aa80c0ad
-size 367
+fileFormatVersion: 2
+guid: c7dc25533c0580d418e49496a16248d7
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Kitchen/CabinetF03.prefab
+  uploadId: 785398

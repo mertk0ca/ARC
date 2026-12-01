@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:42f12bb6ec43ae5fe7aad3a26866258a7570ee39c99cdf81749aafb12cf19c3b
-size 373
+fileFormatVersion: 2
+guid: 3beafa2067be67a4d83ab0437e1f66e0
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Kitchen/KitchenExhaust04.prefab
+  uploadId: 785398

@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b84c28f6cdcc90a1347c69f20084d43f0258e2f720fc6238831cc5d3df3e9037
-size 399
+fileFormatVersion: 2
+guid: d7179129c8e953748b05cf886b064821
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Materials/Table/mat_Table05.mat
+  uploadId: 785398

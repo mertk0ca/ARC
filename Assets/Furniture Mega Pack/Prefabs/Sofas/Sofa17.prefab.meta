@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:0e39e0260c4a2af8627571f7470b6d7f175a69a5c935a32cc08ecf3da16da2ef
-size 361
+fileFormatVersion: 2
+guid: a9cb10b2359111043b168606bc955418
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Sofas/Sofa17.prefab
+  uploadId: 785398

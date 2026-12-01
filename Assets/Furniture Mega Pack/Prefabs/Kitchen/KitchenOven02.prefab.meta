@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5245f0db2f3fd659b7cc66f2f0ad125dec6267b03ad2a5bdbc0256e0905831ed
-size 370
+fileFormatVersion: 2
+guid: d934d292433214141a635aa9f17d12ce
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Kitchen/KitchenOven02.prefab
+  uploadId: 785398

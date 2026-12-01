@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:c1761c76e2ec8ff1dcb96f3e9ca45c86701b38346580fedf86d47c447af0efb9
-size 363
+fileFormatVersion: 2
+guid: 9f0b6996bd8296e4985bab0d635dbdb6
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Kitchen/Sink01.prefab
+  uploadId: 785398

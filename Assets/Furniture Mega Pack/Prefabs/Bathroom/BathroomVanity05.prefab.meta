@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d5bfd70b29e370ab2276184a51d9b1cdb0ce826a2c9724ef5a2d6433c9210347
-size 374
+fileFormatVersion: 2
+guid: e893b9d2cbd02794c996459e7f1858a8
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Bathroom/BathroomVanity05.prefab
+  uploadId: 785398

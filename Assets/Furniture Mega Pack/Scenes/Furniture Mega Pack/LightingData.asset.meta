@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d78dc2fb4396fb5c248975d1b61be3f42c33cf6a1381bef17904950a3f7eb40a
-size 415
+fileFormatVersion: 2
+guid: 93ad4ebcdc6b5174aa61b07d5204ac64
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 112000000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Scenes/Furniture Mega Pack/LightingData.asset
+  uploadId: 785398

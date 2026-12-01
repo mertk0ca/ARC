@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:7a83e8bd8e5d5c6a74726bb3a2e37c0b947e948086589c693b4a7b9fd715f437
-size 368
+fileFormatVersion: 2
+guid: a50f3cabaf6a3f64ea88e170457f2af3
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Cushioins/Cushion11.prefab
+  uploadId: 785398

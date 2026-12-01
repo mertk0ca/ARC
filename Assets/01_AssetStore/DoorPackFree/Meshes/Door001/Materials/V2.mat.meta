@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:7e2c07bd3533e46b03920c7bf740b99d94dd5af86e08a01dd7c4e91a02a672f7
-size 401
+fileFormatVersion: 2
+guid: 8bf0befb68296734682237e45c19dba2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 148411
+  packageName: Door Free Pack Aferar
+  packageVersion: 1.0
+  assetPath: Assets/01_AssetStore/DoorPackFree/Meshes/Door001/Materials/V2.mat
+  uploadId: 318539

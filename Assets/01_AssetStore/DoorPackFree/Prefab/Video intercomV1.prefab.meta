@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:3fddf4f82fa308ef1b83fbd31d0d5f58b99ce8ec506796f0ec23525cf4839ac9
-size 366
+fileFormatVersion: 2
+guid: 98859ffeeab916344bce9e52e502eac9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 148411
+  packageName: Door Free Pack Aferar
+  packageVersion: 1.0
+  assetPath: Assets/01_AssetStore/DoorPackFree/Prefab/Video intercomV1.prefab
+  uploadId: 318539

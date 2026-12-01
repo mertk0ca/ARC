@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:7904cc19f764ee7d62bfae6475a43856f2d199fc5a25d0059e73eb12fbdfd881
-size 367
+fileFormatVersion: 2
+guid: 03b243ebf72161c4aab2962242bee1f4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Bathroom/BathTub03.prefab
+  uploadId: 785398

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:7c53eb5af3f0236d5f37e670c93bdace836e139cfcc719d74167d1ea54e5fd1f
-size 363
+fileFormatVersion: 2
+guid: 9b54a3455efd7404eb594daa3a9891e2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Chairs/Chair47.prefab
+  uploadId: 785398

@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Rendering;
 
 public class FloorVisibilityManager : MonoBehaviour
 {
@@ -11,39 +12,46 @@ public class FloorVisibilityManager : MonoBehaviour
     }
 
     [System.Serializable]
+    public struct CachedRendererEntry
+    {
+        public Renderer renderer;
+        public ShadowCastingMode originalShadowMode;
+    }
+
+    [System.Serializable]
     public class FloorGroup
     {
-        public string label = "Kat Mobilyaları";
+        public string label = "Kat MobilyalarÄ±";
 
-        [Tooltip("Gizlenecek/gösterilecek mobilyaların ana objelerini (parent) buraya sürükle.")]
+        [Tooltip("Gizlenecek/gÃ¶sterilecek mobilyalarÄ±n ana objelerini (parent) buraya sÃ¼rÃ¼kle.")]
         public List<GameObject> furnitureRoots = new List<GameObject>();
 
-        [HideInInspector] public List<Renderer> cachedRenderers = new List<Renderer>();
+        [HideInInspector] public List<CachedRendererEntry> cachedRenderers = new List<CachedRendererEntry>();
         [HideInInspector] public bool? lastVisibleState = null;
     }
 
-    [Header("Kamera ve Kat Ayarları")]
-    [Tooltip("Boş bırakılırsa Camera.main kullanılır.")]
+    [Header("Kamera ve Kat AyarlarÄ±")]
+    [Tooltip("BoÅŸ bÄ±rakÄ±lÄ±rsa Camera.main kullanÄ±lÄ±r.")]
     public Camera targetCamera;
 
-    [Tooltip("Bu Y değerinin altı 1. kat kabul edilir (merdiven alt başlangıcı).")]
+    [Tooltip("Bu Y deÄŸerinin altÄ± 1. kat kabul edilir (merdiven alt baÅŸlangÄ±cÄ±).")]
     public float floor1MaxY = 1.0f;
 
-    [Tooltip("Bu Y değerinin üstü 2. kat kabul edilir (merdiven üst bitişi / 2. kat zemini).")]
+    [Tooltip("Bu Y deÄŸerinin Ã¼stÃ¼ 2. kat kabul edilir (merdiven Ã¼st bitiÅŸi / 2. kat zemini).")]
     public float floor2MinY = 2.8f;
 
-    [Tooltip("Eşik geçişlerinde ani gidip gelmeyi önlemek için tolerans (metre).")]
+    [Tooltip("EÅŸik geÃ§iÅŸlerinde ani gidip gelmeyi Ã¶nlemek iÃ§in tolerans (metre).")]
     public float hysteresisMargin = 0.15f;
 
-    [Header("İsteğe Bağlı Merdiven Alanı (Trigger)")]
-    [Tooltip("Doldurulursa kameranın bu Box Collider içinde olması da merdiven sayılır.")]
+    [Header("Ä°steÄŸe BaÄŸlÄ± Merdiven AlanÄ± (Trigger)")]
+    [Tooltip("Doldurulursa kameranÄ±n bu Box Collider iÃ§inde olmasÄ± da merdiven sayÄ±lÄ±r.")]
     public Collider stairsZoneCollider;
 
-    [Header("Performans Ayarları")]
-    [Tooltip("Gizlenen objelerin gölge üretmesini de kapatır.")]
+    [Header("Performans AyarlarÄ±")]
+    [Tooltip("Gizlenen objelerin gÃ¶lge Ã¼retmesini de kapatÄ±r (baÅŸlangÄ±Ã§ta Off olanlar hep Off kalÄ±r).")]
     public bool disableShadowsWhenHidden = true;
 
-    [Header("Kat Grupları")]
+    [Header("Kat GruplarÄ±")]
     public FloorGroup floor1Group = new FloorGroup { label = "1. Kat" };
     public FloorGroup floor2Group = new FloorGroup { label = "2. Kat" };
 
@@ -134,6 +142,8 @@ public class FloorVisibilityManager : MonoBehaviour
         group.cachedRenderers.Clear();
         if (group.furnitureRoots == null) return;
 
+        HashSet<Renderer> seen = new HashSet<Renderer>();
+
         for (int i = 0; i < group.furnitureRoots.Count; i++)
         {
             GameObject root = group.furnitureRoots[i];
@@ -142,10 +152,14 @@ public class FloorVisibilityManager : MonoBehaviour
             Renderer[] renderers = root.GetComponentsInChildren<Renderer>(true);
             for (int r = 0; r < renderers.Length; r++)
             {
-                if (renderers[r] != null && !group.cachedRenderers.Contains(renderers[r]))
+                Renderer rend = renderers[r];
+                if (rend == null || !seen.Add(rend)) continue;
+
+                group.cachedRenderers.Add(new CachedRendererEntry
                 {
-                    group.cachedRenderers.Add(renderers[r]);
-                }
+                    renderer = rend,
+                    originalShadowMode = rend.shadowCastingMode
+                });
             }
         }
     }
@@ -170,16 +184,21 @@ public class FloorVisibilityManager : MonoBehaviour
 
         for (int i = 0; i < group.cachedRenderers.Count; i++)
         {
-            Renderer rend = group.cachedRenderers[i];
-            if (rend == null) continue;
+            CachedRendererEntry entry = group.cachedRenderers[i];
+            if (entry.renderer == null) continue;
 
-            rend.enabled = visible;
+            entry.renderer.enabled = visible;
 
             if (disableShadowsWhenHidden)
             {
-                rend.shadowCastingMode = visible
-                    ? UnityEngine.Rendering.ShadowCastingMode.On
-                    : UnityEngine.Rendering.ShadowCastingMode.Off;
+                if (visible)
+                {
+                    entry.renderer.shadowCastingMode = entry.originalShadowMode;
+                }
+                else if (entry.originalShadowMode != ShadowCastingMode.Off)
+                {
+                    entry.renderer.shadowCastingMode = ShadowCastingMode.Off;
+                }
             }
         }
     }

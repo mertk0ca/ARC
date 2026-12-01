@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:9a87687769a077d3ba37cf978a05196fd641ead76456beadd834e2604c3c4a1d
-size 359
+fileFormatVersion: 2
+guid: 59ab4094ec86962499c90fd46325933e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Beds/Bed27.prefab
+  uploadId: 785398

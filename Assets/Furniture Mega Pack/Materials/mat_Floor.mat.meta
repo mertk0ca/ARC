@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:fa10d7debcf38f5bae0ff4bd8ab540090fcc7c7659fa5656139433275719c62e
-size 391
+fileFormatVersion: 2
+guid: 73251e2cf82b20a45bd5b549fd449e8e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Materials/mat_Floor.mat
+  uploadId: 785398

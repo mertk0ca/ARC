@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a602d99229ba4ed870565d94c0e5ea247f9f405c07f131f3ebcad980596e086d
-size 363
+fileFormatVersion: 2
+guid: 94aeabc286da0674ba4ef0c41ca21dd0
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Tables/Table29.prefab
+  uploadId: 785398

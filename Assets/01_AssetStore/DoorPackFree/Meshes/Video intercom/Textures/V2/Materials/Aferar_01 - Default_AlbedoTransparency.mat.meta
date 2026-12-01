@@ -1,3 +1,8 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f11c537f0072ae3f070ba1ae3bef3b73262412adaa0d47a671e215872e48ca44
-size 188
+fileFormatVersion: 2
+guid: dd772b5d544819647afa9659ba845e33
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a06674b1bd172a8eb27718ba713041b60c9d6cc6c2d9f7750b9d5f9000b98467
-size 369
+fileFormatVersion: 2
+guid: 6fbaee036fe391c459651218c11422f2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Bathroom/WashBasin02.prefab
+  uploadId: 785398

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d8feba537b600bbdc6bfaefc87254c0bd363eab4b3569e752f12dbb4f59258d4
-size 373
+fileFormatVersion: 2
+guid: 68ab989994cad484eb4bad46572625b7
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Prefabs/Kitchen/CabinetGCorner02.prefab
+  uploadId: 785398

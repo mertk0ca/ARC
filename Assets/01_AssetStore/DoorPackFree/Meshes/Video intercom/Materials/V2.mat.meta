@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:8e545559fa81d502289e1bcd9ac82b6627a75b48f8afc1542c31fadba118182c
-size 408
+fileFormatVersion: 2
+guid: 20c3ebf242586e74cb5d2e2deb379c31
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 148411
+  packageName: Door Free Pack Aferar
+  packageVersion: 1.0
+  assetPath: Assets/01_AssetStore/DoorPackFree/Meshes/Video intercom/Materials/V2.mat
+  uploadId: 318539

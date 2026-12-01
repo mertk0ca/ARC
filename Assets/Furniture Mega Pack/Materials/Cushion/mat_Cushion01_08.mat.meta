@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:c5e7c5c4126873adb7bbec9d93c1b239b071f694f9024f08f74a7c2b1db5118a
-size 406
+fileFormatVersion: 2
+guid: 2a00fb06ad3179c4a884ac8f38fbfb4a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Materials/Cushion/mat_Cushion01_08.mat
+  uploadId: 785398

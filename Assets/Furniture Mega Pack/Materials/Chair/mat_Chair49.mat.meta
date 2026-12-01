@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f63a67c0ec674155763d7c716aa1cdec120b4640b6356e9ed3606ab3d08ff844
-size 399
+fileFormatVersion: 2
+guid: 9b2ca8db50f5ca64c849b33dbcb73abb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Materials/Chair/mat_Chair49.mat
+  uploadId: 785398

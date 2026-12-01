@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:43d2a2cf65d78f4de025ba01addd07d6d8dddfccb98a99b334d33799e6e7fa59
-size 397
+fileFormatVersion: 2
+guid: 5bcccac276394cf4a887ac81aef4b2c1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 330002
+  packageName: Furniture Mega Pack - Free
+  packageVersion: 1.0
+  assetPath: Assets/Furniture Mega Pack/Materials/Sofa/mat_Sofa20.mat
+  uploadId: 785398
